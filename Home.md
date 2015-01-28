@@ -176,5 +176,5 @@ You can anytime update the charts data shown by redraw the chart, and you have t
 ```
 
 ## Copyright
-For any question or issue reporting, Please contact **Steve Schofield** (stevebschofield@gmail.com)<br>
+For any question or issue reporting, Please contact **Steve Schofield** (steve@nuwe.co)<br>
 **Copyrights (c) 2012-2014 Nu Wellness Ltd**
