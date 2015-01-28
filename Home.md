@@ -1,6 +1,6 @@
 ## Nuwe Score Charts Framework
 <img src="https://cloud.githubusercontent.com/assets/6021383/5933623/c6a32252-a6cb-11e4-9451-0defe4c631e2.png">
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;
 <img src="https://cloud.githubusercontent.com/assets/6021383/5933629/d0d74154-a6cb-11e4-9bc7-b7b4bfc3dbab.png">
 <br>
 It is informative and interactive charts library for iOS (_**NUDialChart**_, **_NUBarChart_**), very easy to import with dataSource & data delegate design pattern.
