@@ -12,6 +12,15 @@ Full customization for changing the data input size or bar colors or font colors
 You will need **LLVM 3.0** or later in order to build.
 
 ## Developer Integration Guide
+### Using [CocoaPods](http://cocoapods.org) Installation:
+
+````ruby
+# For latest release published via cocoapods, Add the following line to your **Podfile**
+pod 'NuweScoreCharts'
+````
+
+Yeah, It is just that simple ;)
+
 ### Using ‘**.framework**’ downloaded file
 1. Import The **_NuweScoreCharts_** Framework <br><br><img src="https://cloud.githubusercontent.com/assets/6021383/5933628/d0d30f94-a6cb-11e4-9834-0a42e1770c34.png" align="center"><br><br>
 2. Make sure to properly _**“copy items if needed”**_<br><br><img src="https://cloud.githubusercontent.com/assets/6021383/5933627/d0b40a04-a6cb-11e4-92ee-6c79ae4add96.png" align="center"><br><br>
@@ -22,9 +31,6 @@ You could ignore this step in case you will create your charts from the code and
 You can create any chart directly from code like:<br>
 `[[NUDialChart alloc] initWithFrame:self.DialChartContainerView.bounds];`
 <br>
-
-### Using 'CocoaPods' Installation
-//_**TODO**_
 
 
 ## Code Integration & Setup
@@ -177,4 +183,4 @@ You can anytime update the charts data shown by redraw the chart, and you have t
 
 ## Copyright
 For any question or issue reporting, Please contact **Steve Schofield** (steve@nuwe.co)<br>
-**Copyrights (c) 2012-2014 Nu Wellness Ltd**
+**Copyrights (c) 2012-2015 Nu Wellness Ltd**
